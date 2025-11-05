@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinesh — Cyber Security Portfolio</title>
+  <style>
+    /* Basic Reset */
+    * {margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif;}
+    body {background:#0f111a; color:#fff; line-height:1.6;}
+    a {text-decoration:none; color:inherit;}
+
+    /* Header */
+    header {background:#1f2233; padding:2rem 0; text-align:center;}
+    header h1 {font-size:2.5rem; margin-bottom:0.5rem; color:#00ffcc;}
+    header p {font-size:1.2rem; color:#ccc;}
+
+    /* Navigation */
+    nav {display:flex; justify-content:center; gap:2rem; background:#151823; padding:1rem 0;}
+    nav a {color:#fff; font-weight:bold; transition:0.3s;}
+    nav a:hover {color:#00ffcc;}
+
+    /* Sections */
+    section {padding:4rem 2rem;}
+    h2 {color:#00ffcc; margin-bottom:1rem; text-align:center;}
+    .container {max-width:1200px; margin:0 auto;}
+
+    /* Skills */
+    .skills {display:flex; flex-wrap:wrap; justify-content:center; gap:1rem;}
+    .skill {background:#1f2233; padding:1rem 2rem; border-radius:10px;}
+
+    /* Projects */
+    .projects {display:flex; flex-wrap:wrap; gap:2rem; justify-content:center;}
+    .project {background:#1f2233; padding:1.5rem; border-radius:10px; width:300px;}
+    .project h3 {margin-bottom:0.5rem; color:#fff;}
+    .project p {color:#ccc;}
+
+    /* Contact */
+    .contact {text-align:center;}
+    .contact a {display:inline-block; margin:0.5rem 1rem; background:#00ffcc; color:#000; padding:0.5rem 1rem; border-radius:5px; transition:0.3s;}
+    .contact a:hover {background:#00ddb3;}
+
+    /* Footer */
+    footer {text-align:center; padding:2rem; background:#151823; color:#ccc;}
+
+    /* Responsive */
+    @media(max-width:768px){
+      .projects {flex-direction:column; align-items:center;}
+      .skills {flex-direction:column; align-items:center;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Dinesh kumar.S</h1>
+    <p>Cyber Security Specialist — Ethical Hacking, Network Security, Penetration Testing & Digital Forensics</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="container">
+      <p>Hello! I am Dinesh kumar.S, a passionate Cyber Security professional specializing in ethical hacking, network security, penetration testing, and digital forensics. I hold a BE in Cyber Security and have hands-on experience in protecting systems and networks from cyber threats.</p>
+      <p>Education: Bachelor of Engineering in Cyber Security</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="container skills">
+      <div class="skill">Ethical Hacking</div>
+      <div class="skill">Network Security</div>
+      <div class="skill">Penetration Testing</div>
+      <div class="skill">Digital Forensics</div>
+      <div class="skill">App Developing</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="container projects">
+      <div class="project">
+        <h3>Website Penetration Test</h3>
+        <p>Performed a full security assessment on a corporate website, identifying vulnerabilities and recommending solutions.</p>
+      </div>
+      <div class="project">
+        <h3>Network Security Audit</h3>
+        <p>Conducted a network security audit for a small enterprise, enhancing firewall and intrusion detection systems.</p>
+      </div>
+      <div class="project">
+        <h3>Digital Forensics Case</h3>
+        <p>Analyzed a simulated cybercrime case to recover deleted files and trace the source of the breach.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="container contact">
+      <a href="mailto:Dinesh@example.com">Email Me</a>
+      <a href="https://github.com/anonymousuuser07-art" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Dinesh kumar.S | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e){
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+
+</body>
+</html>
